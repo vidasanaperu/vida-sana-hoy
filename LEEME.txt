@@ -1,0 +1,19 @@
+VIDA SANA HOY 2.0 - LISTA PARA PUBLICAR
+
+CAMBIOS REALIZADOS:
+- Botones cambiados a: "Compra ya"
+- Se eliminó la frase "Checkout Limpio"
+- Nueva frase: "Compra segura y protegida mediante Hotmart"
+- WhatsApp configurado: +51 964 742 717
+- Enlace de compra configurado:
+  https://go.hotmart.com/J106730687P?ap=3ce2
+
+ARCHIVOS:
+- index.html
+- logo.png
+- hero.jpg
+
+PARA PUBLICAR:
+1. Descomprime este archivo.
+2. Reemplaza los archivos actuales de GitHub por estos tres.
+3. Confirma los cambios en la rama principal.
